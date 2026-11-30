@@ -53,11 +53,11 @@
  "last_fill_check": "2026-11-30T00:00:00Z",
  "pending": {
   "GDX": {
-   "id": "aeddd91d-ecb9-4bc2-bce1-b5fdbc71dea4",
+   "id": "ca32d25c-c325-45e0-aca8-7adbc6b64c90",
    "side": "sell",
    "qty": 1,
-   "px": 78.01,
-   "ts": "2026-11-30 08:36:50"
+   "px": 77.93,
+   "ts": "2026-11-30 08:43:01"
   }
  },
  "seen_fills": [
@@ -563,7 +563,7 @@
  "_cash": 24717.6,
  "arrival_ts": {},
  "follow_last": {
-  "asset": 130735.59,
-  "ts": "2026-11-30 08:39:56"
+  "asset": 130772.88,
+  "ts": "2026-11-30 08:43:01"
  }
 }
