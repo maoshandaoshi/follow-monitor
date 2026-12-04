@@ -54,7 +54,7 @@
   "TEM:2026-12-03": true,
   "KYMR:2026-12-03": true
  },
- "last_report": "2026-12-02",
+ "last_report": "2026-12-03",
  "last_fill_check": "2026-12-04T00:00:00Z",
  "pending": {},
  "seen_fills": [
@@ -619,7 +619,7 @@
  "_cash": 1276.8,
  "arrival_ts": {},
  "follow_last": {
-  "asset": 128093.59,
-  "ts": "2026-12-03 19:57:54"
+  "asset": 127893.86,
+  "ts": "2026-12-03 20:00:58"
  }
 }
